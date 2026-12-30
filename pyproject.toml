@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools >= 68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alabubarus"
+version = "1.0.3"
+description = "Alabuba is a collection of educational Python functions for working with products, customers, and calculations."
+readme = "README_RU.md"
+requires-python = ">=3.8"
+license = "MIT"
+authors = [
+    {name = "vIDzet"}
+]
+keywords = ["python", "libraly"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
